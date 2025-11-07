@@ -1,0 +1,99 @@
+body {
+    background-image: url('bg_img.jpg');
+    font-family: "Macondo Swash Caps", cursive;
+    margin: 0;
+    padding: 0;
+}
+
+.macondo-swash-caps-regular {
+  font-family: "Macondo Swash Caps", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+h1 {
+    font-family: "Macondo Swash Caps", cursive;
+    color: #FFFFFFff;
+    text-align: center;
+    padding: 20px;
+    font-size: 75px;
+} 
+
+.mycontainer {
+    width: 45%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 20px 20px 40px 20px;
+    text-align: center;
+    gap: 20px;
+    font-family: "Macondo Swash Caps", cursive;
+}
+
+.mycontainer2 {
+    width: 40%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto;
+    padding: auto;
+    text-align: center;
+    gap: 20px;
+    font-family: "Macondo Swash Caps", cursive;
+}
+
+input[type=text], input[type=password] {
+    width: 50%;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 24px;
+    border-radius: 12px;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+    border: 2px solid #e1ba3f;
+    outline: none;
+}
+
+.mycontainer .status {
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.mycontainer2 .status {
+    border-radius: 5px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #e1ba3f;
+    text-align: center;
+    font-size: 50px;
+    font-family: "Macondo Swash Caps", cursive;
+}
+
+
+button:hover {
+  opacity: 0.8;
+}
+
+button {
+    background-color: #e1ba3f;
+    border: none;
+    color: white;
+    padding: 10px 24px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 32px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+    font-family: "Macondo Swash Caps", cursive;
+}
+
+.glow {
+  text-align: center;
+  text-shadow: 0 0 10px #fff, 0 0 20px #FFF9D8ff, 0 0 30px #FFF3B1ff, 0 0 40px #FFED8Aff, 0 0 50px #FEE663ff, 0 0 60px #FEE03Cff, 0 0 70px #FEDA15ff;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="welstyles.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Welcome to Familiar Tongues</title>
+    </head>
+    <body>
+        <h1 class="glow">Welcome Scholar!</h1>
+
+        <div class="mycontainer">
+            <div class="status">
+                <div>
+                    <h2>Sign in</h2>
+                </div>
+                <div class="myform">
+                    <form action="login.php" method="post">
+                        <div class="glow" style="color: #FFFFFFff;">
+                        <label for="username" style="font-size: 26px;">Username:</label><br>
+                        <input type="text" name="username" required><br>
+                        <label for="password" style="font-size: 26px;">Password:</label><br>
+                        <input type="password" name="password" required><br>
+                        </div><br>                        
+                        <button  type="submit" form="login" value="Login">Login</button>
+                    </form>
+                 </div>
+            </div>
+            <div class="status">
+            <div>
+                <h2>New Mage?</h2>
+            </div>
+            <button onclick="window.location.href='register.html'">Register Here</button>
+            </div>
+        </div>
+    </body>
+</html>
